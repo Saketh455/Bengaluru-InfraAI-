@@ -1,0 +1,8 @@
+
+{
+  "name": "Bengaluru Infrastructure Investment Simulator",
+  "description": "A predictive analytics-based framework for data-driven infrastructure planning in Bengaluru, evaluating suitability based on population growth, equity, and connectivity.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
